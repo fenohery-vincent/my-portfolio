@@ -7,6 +7,7 @@ export interface FloatingPhoto {
   distance: number
   duration: number
   delay: number
+  depth: number
 }
 
 export const floatingPhotos: FloatingPhoto[] = [
@@ -19,6 +20,7 @@ export const floatingPhotos: FloatingPhoto[] = [
     distance: 14,
     duration: 5,
     delay: 0,
+    depth: 40,
   },
   {
     src: '/images/floating/photo-2.jpg',
@@ -29,6 +31,7 @@ export const floatingPhotos: FloatingPhoto[] = [
     distance: 10,
     duration: 6,
     delay: 0.4,
+    depth: 70,
   },
   {
     src: '/images/floating/photo-3.jpg',
@@ -39,5 +42,6 @@ export const floatingPhotos: FloatingPhoto[] = [
     distance: 12,
     duration: 7,
     delay: 0.8,
+    depth: 30,
   },
 ]
