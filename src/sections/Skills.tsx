@@ -1,10 +1,11 @@
+import Reveal from '../components/Reveal'
 import { education, skillGroups } from '../data/education'
 
 function Skills() {
   return (
     <section id="skills" className="grid gap-10 border-t border-plum px-6 py-12 md:grid-cols-2">
       {/* Education */}
-      <div>
+      <Reveal direction="left">
         <h2 className="mb-6 font-display text-3xl uppercase tracking-wide text-snow">
           Education
         </h2>
@@ -19,10 +20,10 @@ function Skills() {
             </p>
           </div>
         ))}
-      </div>
+      </Reveal>
 
       {/* Skills */}
-      <div>
+      <Reveal direction="right">
         <h2 className="mb-6 font-display text-3xl uppercase tracking-wide text-snow">
           Skills
         </h2>
@@ -41,7 +42,7 @@ function Skills() {
             </div>
           </div>
         ))}
-      </div>
+      </Reveal>
     </section>
   )
 }

@@ -4,7 +4,7 @@ function Navbar() {
   return (
     <header className="flex items-center justify-between border-b border-plum px-6 py-4 text-xs uppercase tracking-widest">
       <div>
-        <p className="text-snow">Fenohery</p>
+        <p className="text-snow">Yami Adin</p>
         <p className="text-lavender/70">Student & Aspiring Developer</p>
       </div>
 

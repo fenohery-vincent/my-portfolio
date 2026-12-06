@@ -1,3 +1,4 @@
+import Reveal from '../components/Reveal'
 import { contact } from '../data/contact'
 
 const linkClass = 'border-b border-plum py-3 text-lavender hover:text-snow'
@@ -6,7 +7,7 @@ function Contact() {
   return (
     <section id="contact" className="border-t border-plum px-6 py-12">
       <div className="grid gap-10 md:grid-cols-2">
-        <div>
+        <Reveal direction="left">
           <h2 className="font-display text-4xl uppercase leading-tight text-snow">
             Let's work together
           </h2>
@@ -14,9 +15,9 @@ function Contact() {
             I am a student and beginner developer. I am open to student opportunities,
             internships, entry-level digital work, volunteering, and collaborations.
           </p>
-        </div>
+        </Reveal>
 
-        <div className="flex flex-col text-sm">
+        <Reveal direction="right" className="flex flex-col text-sm">
           <a className={linkClass} href={`mailto:${contact.email}`}>
             {contact.email}
           </a>
@@ -27,7 +28,7 @@ function Contact() {
             LinkedIn
           </a>
           <p className="py-3 text-lavender">{contact.location}</p>
-        </div>
+        </Reveal>
       </div>
     </section>
   )

@@ -11,32 +11,39 @@ export interface SkillGroup {
 }
 
 export const education: EducationItem[] = [
+   {
+    title: 'Computer Science AI and Machine Learning',
+    school: 'Sharda University',
+    place: 'India',
+    period: '2026',
+  },
+
+  {
+    title: 'Civil Engineering & Information Technology',
+    school: 'Conservatoire National des Arts et Métiers',
+    place: 'Madagascar',
+    period: '2025',
+  },
+
+  {
+    title: 'Graphic Design Certificate',
+    school: 'Orange Digital Center',
+    place: 'Madagascar',
+    period: '2025',
+  },
+
   {
     title: 'High School Graduation',
-    school: 'High school',
+    school: 'Ecole Sacré-Cœur Antanimena',
     place: 'Madagascar',
     period: '2019',
   },
-  {
-    title: 'Information Technology',
-    school: 'CNAM',
-    place: 'Madagascar',
-  },
-  {
-    title: 'University studies',
-    school: 'Sharda University',
-    place: 'India',
-  },
-  {
-    title: 'Graphic Design Certificate',
-    school: 'Add the issuing organization',
-    place: 'Add the place',
-  },
+
 ]
 
 export const skillGroups: SkillGroup[] = [
-  { label: 'Learning (Programming)', items: ['HTML', 'CSS', 'JavaScript', 'React'] },
-  { label: 'Tools', items: ['VS Code', 'Git', 'GitHub', 'Figma', 'AI coding assistants'] },
+  { label: 'Learning (Programming)', items: ['HTML, CSS & JavaScript', 'python', 'Java', 'React'] },
+  { label: 'Tools', items: ['VS Code', 'Git', 'GitHub', 'Stack Overflow', 'AI coding assistants'] },
   { label: 'Creative', items: ['Graphic design', 'Visual communication', 'UI/UX design'] },
   {
     label: 'Strengths',
