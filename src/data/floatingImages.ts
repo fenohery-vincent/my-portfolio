@@ -12,7 +12,7 @@ export interface FloatingPhoto {
 
 export const floatingPhotos: FloatingPhoto[] = [
   {
-    src: '/images/floating/photo-1.jpg',
+    src: `${import.meta.env.BASE_URL}images/floating/photo-1.jpg`,
     alt: 'Photo from my journey',
     position: 'right-[8%] top-12',
     width: 200,
@@ -23,7 +23,7 @@ export const floatingPhotos: FloatingPhoto[] = [
     depth: 40,
   },
   {
-    src: '/images/floating/photo-2.jpg',
+    src: `${import.meta.env.BASE_URL}images/floating/photo-2.jpg`,
     alt: 'Photo from my journey',
     position: 'right-[28%] top-72',
     width: 160,
@@ -34,7 +34,7 @@ export const floatingPhotos: FloatingPhoto[] = [
     depth: 70,
   },
   {
-    src: '/images/floating/photo-3.jpg',
+    src: `${import.meta.env.BASE_URL}images/floating/photo-3.jpg`,
     alt: 'Photo from my journey',
     position: 'right-[6%] bottom-16',
     width: 180,
