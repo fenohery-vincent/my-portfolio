@@ -9,4 +9,11 @@
   --color-lavender: #c9a7ff;
   --color-lavender-light: #e5d5ff;
   --color-snow: #faf7ff;
+  --font-display: "Anton", sans-serif;
+  --font-body: "Inter", sans-serif;
+  --font-script: "Mrs Saint Delafield", cursive;
+}
+
+body {
+  font-family: var(--font-body);
 }
